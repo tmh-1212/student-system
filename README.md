@@ -1,6 +1,6 @@
 # 🎓 Student Management System (Admin Panel)
 
-A desktop-based **Student Management System** built with **Java Swing** and **MySQL**, featuring an **Admin Login System**, full CRUD operations, and an interactive data table with pagination.
+A desktop-based **Student Management System** built using **Java Swing** and **MySQL**, featuring a secure **Admin Login System**, full CRUD operations, and an interactive dashboard.
 
 ---
 
@@ -9,44 +9,44 @@ A desktop-based **Student Management System** built with **Java Swing** and **My
 ### 🔐 Authentication
 
 * Admin login system
-* Credential validation using MySQL database
-* Protected access to the main dashboard
+* Secure access to the system
+* Credential validation using MySQL
 
 ### 📊 Student Management
 
 * ➕ Add new students
-* ✏️ Update existing student records
-* ❌ Delete students with confirmation
+* ✏️ Update student records
+* ❌ Delete students (with confirmation)
 * 🔍 Search students by ID or name
-* 📋 Display all students in a table
+* 📋 Display students in a table
 
 ### 🧠 Smart Functionality
 
 * Input validation (email format, required fields)
 * Click table row to auto-fill form
-* Pagination support (Prev / Next navigation)
-* Sorting and structured table view
+* Pagination (Prev / Next navigation)
+* Table sorting support
 
 ### 🎨 User Interface
 
-* Clean admin dashboard layout
-* Form panel (left) + data table (right)
-* Styled buttons and organized sections
+* Clean and structured admin dashboard
+* Left panel (form) + right panel (table)
+* Styled buttons and layout
 
 ---
 
 ## 🛠️ Technologies Used
 
-* **Java (JDK 11+)**
-* **Java Swing (GUI)**
-* **MySQL (Database)**
-* **JDBC (MySQL Connector)**
+* Java (JDK 11+)
+* Java Swing (GUI)
+* MySQL (Database)
+* JDBC (MySQL Connector)
 
 ---
 
 ## 📂 Project Structure
 
-```id="l3qj2c"
+```bash
 src/
 │── Main.java
 │── LoginUI.java
@@ -69,7 +69,7 @@ sql/
 
 ### 1. Clone the Repository
 
-```bash id="7c2p0x"
+```bash
 git clone https://github.com/your-username/student-management-system.git
 cd student-management-system
 ```
@@ -80,41 +80,15 @@ cd student-management-system
 
 Run the SQL script:
 
-```sql id="8yozlr"
+```sql
 source sql/setup.sql;
-```
-
----
-
-### 3. Create Admin Table (if not included)
-
-```sql id="7n6d7p"
-CREATE TABLE admins (
-    id INT PRIMARY KEY AUTO_INCREMENT,
-    username VARCHAR(50) UNIQUE,
-    password VARCHAR(100)
-);
-
-INSERT INTO admins (username, password)
-VALUES ('admin', '1234');
-```
-
----
-
-### 4. Configure Database Connection
-
-Edit `DBConnection.java`:
-
-```java id="p9m0ls"
-private static final String USER = "root";
-private static final String PASSWORD = "your_password";
 ```
 
 ---
 
 ### 5. Compile the Project
 
-```bash id="2x8r6z"
+```bash
 javac -cp "lib/mysql-connector-j-*.jar" -d out src/*.java
 ```
 
@@ -122,7 +96,7 @@ javac -cp "lib/mysql-connector-j-*.jar" -d out src/*.java
 
 ### 6. Run the Application
 
-```bash id="mq2x5m"
+```bash
 java -cp "out;lib/mysql-connector-j-*.jar" Main
 ```
 
@@ -130,24 +104,14 @@ java -cp "out;lib/mysql-connector-j-*.jar" Main
 
 ---
 
-## 📸 Screenshots
+## 🔐 Default Admin Credentials
 
-*Add screenshots here (recommended):*
+```
+Username: admin
+Password: admin123
+```
 
-* 🔐 Login Screen
-* 📊 Admin Dashboard
-* ➕ Add Student Form
-* 🔍 Search Feature
-
----
-
-## 🔒 Future Improvements
-
-* 🔐 Password hashing (security enhancement)
-* 👥 Role-based access (Admin/User)
-* 📄 Export data to PDF/Excel
-* 🌐 Convert to web application (Spring Boot + React)
-* 🎨 Upgrade UI to JavaFX
+👉 Use these credentials to log in after setup.
 
 ---
 
@@ -156,14 +120,14 @@ java -cp "out;lib/mysql-connector-j-*.jar" Main
 **Tesfamikael Hailu**
 
 * 💼 Aspiring Full-Stack Developer
-* 🌐 Portfolio: (Add your link here)
-* 🔗 GitHub: https://github.com/your-username
+* 🌐 Portfolio: (https://tesfamikael.netlify.app/)
+* 🔗 GitHub: https://github.com/tmh-1212
 
 ---
 
 ## ⭐ Contributing
 
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
+Feel free to fork this project and submit pull requests.
 
 ---
 
