@@ -1,4 +1,4 @@
-# Student Management System (v2 — Production Refactor)
+# Student Management System 
 
 Java Swing + MySQL desktop app with layered architecture, login, pagination, CSV export, and sorting.
 
